@@ -1,1 +1,1 @@
-*Created October 16th 2023 by Griffin*
+_**This wiki was created by TheJavaEngineers on October 16th.**_
