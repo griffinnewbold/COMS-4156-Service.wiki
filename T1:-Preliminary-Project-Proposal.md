@@ -20,9 +20,9 @@ Part 3:
 
 There are multiple clients that can use our service that meet the target audiences mentioned in lecture. The following describe two client apps that could use our service and serve a potential target audience:
 
-Patient Portal: Doctors and Patients would be registered users within a network and patients would be able to download documents uploaded by their doctors and vice versa, doctors would be able to see previous versions of patient sensitive documents to keep track of medication changes and other important information. 
+1. Patient Portal: Doctors and Patients would be registered users within a network and patients would be able to download documents uploaded by their doctors and vice versa, doctors would be able to see previous versions of patient sensitive documents to keep track of medication changes and other important information. 
  
-Education Platform: Teachers and students would be registered users within a network. Teachers would be able to upload their lesson plans, and homework assignments to share to the students, students would be able to host their notes and complete the homework assigned by their teacher. Depending on assignment specifications students will be able to submit and see multiple submissions  
+2. Education Platform: Teachers and students would be registered users within a network. Teachers would be able to upload their lesson plans, and homework assignments to share to the students, students would be able to host their notes and complete the homework assigned by their teacher. Depending on assignment specifications students will be able to submit and see multiple submissions  
 
 Part 4:
 
